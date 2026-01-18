@@ -1,0 +1,20 @@
+name: volatility_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - tensorflow
+  - pip
+  - pip:
+    - arch
+    - yfinance
+    - pymc
+    - autogluon.tabular
+    - autogluon.timeseries
+    - pyyaml

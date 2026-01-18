@@ -1,0 +1,34 @@
+data:
+   tickers: ["^GSPC", "AAPL", "MSFT"]
+   start_date: "2018-01-01"
+   end_date: "2023-01-01"
+   raw_path: "data/raw"
+   processed_path: "data/processed"
+
+preprocessing:
+   window_size: 22
+   test_size: 0.2
+
+models:
+   garch:
+     p: 1
+     q: 1
+   svm:
+     C: 1.0
+     epsilon: 0.1
+   lstm:
+     units: 32  # Reduced for Jetson
+     epochs: 10  # Reduced for faster training
+     batch_size: 16  # Smaller batch for memory
+   autogluon:
+     time_limit: 30  # Reduced for edge device
+   bayesian:
+     samples: 200  # Reduced for faster MCMC
+     tune: 100
+
+jetson:
+   gpu_enabled: true
+   memory_limit: 4GB  # For Orin Nano
+
+output:
+   results_path: "reports/results"

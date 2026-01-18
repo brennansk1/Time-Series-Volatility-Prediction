@@ -1,0 +1,18 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow==2.11.0  # Compatible with JetPack 5.1.1 CUDA 11.4
+torch==1.13.0+cu116  # PyTorch with CUDA for Jetson
+torchvision==0.14.0+cu116
+torchaudio==0.13.0
+arch
+yfinance
+pymc>=4.0  # Use PyMC v4 with JAX backend
+jax[cuda]  # For GPU acceleration in PyMC
+autogluon.tabular[all]==0.7.0  # Specific version for compatibility
+autogluon.timeseries[all]==0.7.0
+jupyter
+pyyaml
+tensorrt  # For TensorRT optimization
